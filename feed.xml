@@ -3,60 +3,59 @@
   xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
   xmlns:content="http://purl.org/rss/1.0/modules/content/"
   xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>GRETLYS Podcast | مسار الحمل</title>
-    <link>https://gretlys.netlify.app/</link>
-    <atom:link href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
-    <language>ar</language>
-    <copyright>© 2026 GRETLYS Digital Engineering</copyright>
-    <description>بودكاست عربي أسبوعي من GRETLYS Digital Engineering (GDE) يشرح الهندسة الإنشائية وBIM بلغة الطالب والممارس: الأحمال أولًا، ثم النموذج، ثم الدليل المصور والتحقق المستقل.</description>
-    <itunes:author>GRETLYS Digital Engineering</itunes:author>
-    <itunes:summary>بودكاست عربي أسبوعي من GRETLYS Digital Engineering (GDE) يشرح الهندسة الإنشائية وBIM بلغة الطالب والممارس: الأحمال أولًا، ثم النموذج، ثم الدليل المصور والتحقق المستقل.</itunes:summary>
-    <itunes:owner>
-      <itunes:name>GRETLYS Digital Engineering</itunes:name>
-    </itunes:owner>
-    <itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
-    <image>
-      <url>https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg</url>
-      <title>GRETLYS Podcast | مسار الحمل</title>
-      <link>https://gretlys.netlify.app/</link>
-    </image>
-    <itunes:category text="Education">
-      <itunes:category text="How To"/>
-    </itunes:category>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:type>episodic</itunes:type>
-
-    <item>
-      <title>الهندسة الإنشائية: كيف تقف المباني بأمان؟</title>
-      <description>كيف ينتقل الحمل من البلاطة إلى الكمرة إلى العمود إلى الأساس ثم التربة، ولماذا تبدأ المراجعة الهندسية السليمة من الأحمال قبل النموذج.</description>
-      <itunes:summary>كيف ينتقل الحمل من البلاطة إلى الكمرة إلى العمود إلى الأساس ثم التربة، ولماذا تبدأ المراجعة الهندسية السليمة من الأحمال قبل النموذج.</itunes:summary>
-      <itunes:author>GRETLYS Digital Engineering</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
-      <enclosure url="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/ep01-structural.mp3" length="8694500" type="audio/mpeg"/>
-      <guid isPermaLink="false">gretlys-podcast-ep01-structural-2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 09:00:00 +0300</pubDate>
-      <itunes:duration>542</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:season>1</itunes:season>
-      <itunes:episode>1</itunes:episode>
-    </item>
-
-    <item>
-      <title>مسار الحمل | بداية قناة GRETLYS</title>
-      <description>حلقة تعريفية بقناة GRETLYS Podcast | مسار الحمل: هندسة إنشائية وBIM أسبوعيًا، الأحمال أولًا ثم النموذج ثم الدليل المصور والتحقق المستقل.</description>
-      <itunes:summary>حلقة تعريفية بقناة GRETLYS Podcast | مسار الحمل: هندسة إنشائية وBIM أسبوعيًا، الأحمال أولًا ثم النموذج ثم الدليل المصور والتحقق المستقل.</itunes:summary>
-      <itunes:author>GRETLYS Digital Engineering</itunes:author>
-      <itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
-      <enclosure url="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/ep00-trailer.mp3" length="8432228" type="audio/mpeg"/>
-      <guid isPermaLink="false">gretlys-podcast-ep00-trailer-2026-12-31</guid>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
-      <itunes:duration>525</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>trailer</itunes:episodeType>
-      <itunes:season>1</itunes:season>
-      <itunes:episode>0</itunes:episode>
-    </item>
-  </channel>
+<channel>
+<title>GRETLYS Podcast | مسار الحمل</title>
+<link>https://gretlys.netlify.app/</link>
+<atom:link href="https://gretlys.github.io/gretlys-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<language>ar</language>
+<copyright>© 2026 GRETLYS Digital Engineering</copyright>
+<description>بودكاست عربي أسبوعي من GRETLYS Digital Engineering (GDE) يشرح الهندسة الإنشائية وBIM بلغة الطالب والممارس: الأحمال أولًا، ثم النموذج، ثم الدليل المصور والتحقق المستقل.</description>
+<itunes:author>GRETLYS Digital Engineering</itunes:author>
+<itunes:summary>بودكاست عربي أسبوعي من GRETLYS Digital Engineering (GDE) يشرح الهندسة الإنشائية وBIM بلغة الطالب والممارس: الأحمال أولًا، ثم النموذج، ثم الدليل المصور والتحقق المستقل.</itunes:summary>
+<itunes:owner>
+  <itunes:name>GRETLYS Digital Engineering</itunes:name>
+  <itunes:email>egce.consulting@gmail.com</itunes:email>
+</itunes:owner>
+<itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
+<image>
+<url>https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg</url>
+<title>GRETLYS Podcast | مسار الحمل</title>
+<link>https://gretlys.netlify.app/</link>
+</image>
+<itunes:category text="Education">
+  <itunes:category text="How To"/>
+</itunes:category>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<item>
+<title>الهندسة الإنشائية: كيف تقف المباني بأمان؟</title>
+<description>كيف ينتقل الحمل من البلاطة إلى الكمرة إلى العمود إلى الأساس ثم التربة، ولماذا تبدأ المراجعة الهندسية السليمة من الأحمال قبل النموذج.</description>
+<itunes:summary>كيف ينتقل الحمل من البلاطة إلى الكمرة إلى العمود إلى الأساس ثم التربة، ولماذا تبدأ المراجعة الهندسية السليمة من الأحمال قبل النموذج.</itunes:summary>
+<itunes:author>GRETLYS Digital Engineering</itunes:author>
+<itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/ep01-structural.mp3" length="8694500" type="audio/mpeg"/>
+<guid isPermaLink="false">gretlys-podcast-ep01-structural-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0300</pubDate>
+<itunes:duration>542</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:season>1</itunes:season>
+<itunes:episode>1</itunes:episode>
+</item>
+<item>
+<title>مسار الحمل | بداية قناة GRETLYS</title>
+<description>حلقة تعريفية بقناة GRETLYS Podcast | مسار الحمل: هندسة إنشائية وBIM أسبوعيًا، الأحمال أولًا ثم النموذج ثم الدليل المصور والتحقق المستقل.</description>
+<itunes:summary>حلقة تعريفية بقناة GRETLYS Podcast | مسار الحمل: هندسة إنشائية وBIM أسبوعيًا، الأحمال أولًا ثم النموذج ثم الدليل المصور والتحقق المستقل.</itunes:summary>
+<itunes:author>GRETLYS Digital Engineering</itunes:author>
+<itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
+<enclosure url="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/ep00-trailer.mp3" length="8432228" type="audio/mpeg"/>
+<guid isPermaLink="false">gretlys-podcast-ep00-trailer-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0300</pubDate>
+<itunes:duration>525</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episodeType>trailer</itunes:episodeType>
+<itunes:season>1</itunes:season>
+<itunes:episode>0</itunes:episode>
+</item>
+</channel>
 </rss>

@@ -16,9 +16,9 @@
   <itunes:name>GRETLYS Digital Engineering</itunes:name>
   <itunes:email>egce.consulting@gmail.com</itunes:email>
 </itunes:owner>
-<itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg"/>
+<itunes:image href="https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg?v=20270101"/>
 <image>
-<url>https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg</url>
+<url>https://raw.githubusercontent.com/Gretlys/gretlys-podcast/main/cover.jpg?v=20270101</url>
 <title>GRETLYS Podcast | مسار الحمل</title>
 <link>https://gretlys.netlify.app/</link>
 </image>
